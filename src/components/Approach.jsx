@@ -106,7 +106,7 @@ export default function Approach() {
                 onMouseEnter={() => setActive(index)}
                 tabIndex={0}
                 onFocus={() => setActive(index)}
-                className={`group relative border-t border-white/12 py-10 pl-10 outline-none transition-colors duration-500 sm:py-12 sm:pl-14 ${
+                className={`group relative border-t border-white/12 py-10 pl-10 transition-colors duration-500 sm:py-12 sm:pl-14 ${
                   active === index ? 'text-ivory' : 'text-ivory/45'
                 }`}
               >

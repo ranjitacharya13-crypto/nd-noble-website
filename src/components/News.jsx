@@ -8,19 +8,29 @@ import { lenisRef } from '../context/scrollStore.js';
 function ArticleCard({ article, featured = false, compact = false, onOpen }) {
   return (
     <article className={`group ${featured ? '' : 'border-t border-ink/12'}`}>
-      <button
-        type="button"
-        onClick={() => onOpen(article)}
+      <a
+        href={`/insights/${article.slug}/`}
+        onClick={(event) => {
+          if (onOpen) {
+            event.preventDefault();
+            onOpen(article);
+          }
+        }}
         className="block w-full text-left"
-        aria-label={`Read article: ${article.title}`}
       >
-        <ImageReveal src={article.image} alt={article.alt} className="w-full" />
+        <ImageReveal
+          src={article.image}
+          alt={article.alt}
+          width={article.imageSize?.width}
+          height={article.imageSize?.height}
+          className="w-full"
+        />
 
         <div className={`${featured ? 'mt-8' : 'mt-5'}`}>
           <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-ink/55 sm:text-xs">
             <span className="text-champagne-dark">{article.category}</span>
             <span className="h-px w-5 bg-ink/25" />
-            <time>{article.date}</time>
+            <span>{article.date}</span>
             <span className="h-px w-5 bg-ink/25" />
             <span>{article.readTime}</span>
           </div>
@@ -46,7 +56,7 @@ function ArticleCard({ article, featured = false, compact = false, onOpen }) {
             <ArrowUpRight size={13} strokeWidth={1.5} aria-hidden="true" />
           </span>
         </div>
-      </button>
+      </a>
     </article>
   );
 }
@@ -101,14 +111,20 @@ function ArticleModal({ article, onClose }) {
         </div>
 
         <div className="w-full bg-navy-muted">
-          <ImageReveal src={article.image} alt={article.alt} className="w-full" />
+          <ImageReveal
+          src={article.image}
+          alt={article.alt}
+          width={article.imageSize?.width}
+          height={article.imageSize?.height}
+          className="w-full"
+        />
         </div>
 
         <div className="p-7 sm:p-12">
           <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-ink/55 sm:text-xs">
             <span className="text-champagne-dark">{article.category}</span>
             <span className="h-px w-5 bg-ink/25" />
-            <time>{article.date}</time>
+            <span>{article.date}</span>
             <span className="h-px w-5 bg-ink/25" />
             <span>{article.readTime}</span>
           </div>

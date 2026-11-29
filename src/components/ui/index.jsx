@@ -91,7 +91,7 @@ export function KineticChars({ text, className = '', delay = 0, stagger = 0.022 
  * cropping, scaling or parallax. The reveal uses a clip-path mask that ends at
  * full visibility, preserving the original aspect ratio and content.
  */
-export function ImageReveal({ src, alt, className = '', delay = 0 }) {
+export function ImageReveal({ src, alt, className = '', delay = 0, width, height }) {
   const reduced = useReducedMotion();
   return (
     <motion.div
@@ -105,6 +105,8 @@ export function ImageReveal({ src, alt, className = '', delay = 0 }) {
       <img
         src={src}
         alt={alt}
+        width={width}
+        height={height}
         loading="lazy"
         decoding="async"
         className="block h-auto w-full object-contain"
@@ -202,13 +204,18 @@ export function MagneticButton({
       style={{ x: springX, y: springY }}
       className={`${base} ${variants[variant] ?? variants.gold} ${className}`}
     >
-      <span className="relative z-10 flex items-center gap-4">{children}</span>
+      <span
+        style={{ backgroundColor: variant === 'gold' ? '#C7A46A' : undefined }}
+        className="relative z-10 flex items-center gap-4"
+      >
+        {children}
+      </span>
     </Component>
   );
 }
 
 export function SectionLabel({ index, label, tone = 'dark', className = '' }) {
-  const toneClass = tone === 'gold' ? 'text-champagne' : tone === 'light' ? 'text-ivory/65' : 'text-ink/55';
+  const toneClass = tone === 'gold' ? 'text-champagne' : tone === 'light' ? 'text-ivory/75' : 'text-ink/75';
   return (
     <div className={`flex items-center gap-4 ${toneClass} ${className}`}>
       <span className="font-mono text-[11px] uppercase tracking-[0.22em] sm:text-xs">{index}</span>

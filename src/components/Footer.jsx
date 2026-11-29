@@ -3,7 +3,7 @@ import WheelMark from './WheelMark.jsx';
 import { navLinks, services } from '../data/site.js';
 import { useScrollTo } from '../context/scrollStore.js';
 
-export default function Footer() {
+export default function Footer({ home = true }) {
   const scrollTo = useScrollTo();
 
   const goTo = (event, id) => {
@@ -13,7 +13,7 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-navy-deep pb-10 pt-16 text-ivory sm:pt-20">
-      <div className="pointer-events-none absolute -bottom-12 left-1/2 -translate-x-1/2 whitespace-nowrap font-display text-[22vw] leading-none text-white/[0.025] sm:-bottom-24 sm:text-[18vw]">
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-12 left-1/2 -translate-x-1/2 whitespace-nowrap font-display text-[22vw] leading-none text-white/[0.025] sm:-bottom-24 sm:text-[18vw]">
         ND—NOBLE
       </div>
 
@@ -21,14 +21,15 @@ export default function Footer() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_0.9fr] lg:gap-16">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}>
             <a
-              href="#top"
-              onClick={(event) => goTo(event, 'top')}
+              href={home ? '#top' : '/'}
+              onClick={home ? (event) => goTo(event, 'top') : undefined}
               className="inline-flex items-center gap-4"
-              aria-label="ND-NOBLE — back to top"
+              aria-label={home ? 'ND—NOBLE An Expert Pinnacle Consultancy — back to top' : 'ND—NOBLE — home'}
             >
               <WheelMark className="h-12 w-12 text-champagne" />
               <span className="flex flex-col">
                 <span className="font-display text-3xl tracking-[0.12em]">ND—NOBLE</span>
+                {' '}
                 <span className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-champagne/75 sm:text-[11px]">
                   An Expert Pinnacle Consultancy
                 </span>
@@ -46,8 +47,8 @@ export default function Footer() {
               {navLinks.map((link) => (
                 <li key={link.id}>
                   <a
-                    href={`#${link.id}`}
-                    onClick={(event) => goTo(event, link.id)}
+                    href={home ? `#${link.id}` : `/#${link.id}`}
+                    onClick={home ? (event) => goTo(event, link.id) : undefined}
                     className="text-sm font-light text-ivory/65 transition-colors hover:text-champagne sm:text-base"
                   >
                     {link.label}
@@ -60,17 +61,27 @@ export default function Footer() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}>
             <p className="font-mono text-[11px] uppercase tracking-[0.22em] sm:text-xs text-champagne/70">Expertise</p>
             <ul className="mt-6 space-y-3">
-              {services.map((service) => (
-                <li key={service.number}>
-                  <a
-                    href="#expertise"
-                    onClick={(event) => goTo(event, 'expertise')}
-                    className="text-sm font-light text-ivory/65 transition-colors hover:text-champagne sm:text-base"
-                  >
-                    {service.title}
-                  </a>
-                </li>
-              ))}
+              {services.map((service) => {
+                const href =
+                  service.title === 'Corporate Life Skills'
+                    ? '/programmes/corporate-life-skills/'
+                    : service.title === 'Outbound & Adventure'
+                      ? '/programmes/outbound-and-adventure-training/'
+                      : home
+                        ? '#expertise'
+                        : '/#expertise';
+                return (
+                  <li key={service.number}>
+                    <a
+                      href={href}
+                      onClick={href.startsWith('#') ? (event) => goTo(event, 'expertise') : undefined}
+                      className="text-sm font-light text-ivory/65 transition-colors hover:text-champagne sm:text-base"
+                    >
+                      {service.title}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </motion.div>
         </div>
@@ -79,8 +90,8 @@ export default function Footer() {
           <p>© 2026 ND—NOBLE. All rights reserved.</p>
           <p>Excellence begins with the right direction.</p>
           <a
-            href="#top"
-            onClick={(event) => goTo(event, 'top')}
+            href={home ? '#top' : '/'}
+            onClick={home ? (event) => goTo(event, 'top') : undefined}
             className="transition-colors hover:text-champagne"
           >
             Back to top ↑

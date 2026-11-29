@@ -6,7 +6,7 @@ import { MagneticButton } from './ui/index.jsx';
 import { navLinks } from '../data/site.js';
 import { lenisRef, useScrollTo } from '../context/scrollStore.js';
 
-export default function Header() {
+export default function Header({ home = true }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const scrollTo = useScrollTo();
@@ -51,14 +51,15 @@ export default function Header() {
       >
         <div className="mx-auto w-full max-w-[1560px] px-4 sm:px-8 lg:px-12 xl:px-20 flex items-center justify-between gap-4 sm:gap-6">
           <a
-            href="#top"
-            onClick={(event) => goTo(event, 'top')}
+            href={home ? '#top' : '/'}
+            onClick={home ? (event) => goTo(event, 'top') : undefined}
             className="group flex items-center gap-3 text-ivory"
-            aria-label="ND-NOBLE — back to top"
+            aria-label={home ? 'ND—NOBLE Pinnacle Consultancy — back to top' : 'ND—NOBLE — home'}
           >
             <WheelMark className="h-9 w-9 text-champagne transition-transform duration-700 group-hover:rotate-90 sm:h-10 sm:w-10" />
             <span className="flex flex-col leading-none">
               <span className="font-display text-xl tracking-[0.14em] sm:text-2xl">ND—NOBLE</span>
+              {' '}
               <span className="mt-1 font-mono text-[11px] uppercase tracking-[0.22em] text-champagne/80 sm:text-[11px]">
                 Pinnacle Consultancy
               </span>
@@ -69,8 +70,8 @@ export default function Header() {
             {navLinks.map((link) => (
               <a
                 key={link.id}
-                href={`#${link.id}`}
-                onClick={(event) => goTo(event, link.id)}
+                href={home ? `#${link.id}` : `/#${link.id}`}
+                onClick={home ? (event) => goTo(event, link.id) : undefined}
                 className="group relative font-mono text-[11px] uppercase tracking-[0.18em] text-ivory/70 transition-colors hover:text-ivory sm:text-xs"
               >
                 {link.label}
@@ -81,8 +82,8 @@ export default function Header() {
 
           <div className="hidden lg:block">
             <MagneticButton
-              href="#contact"
-              onClick={(event) => goTo(event, 'contact')}
+              href={home ? '#contact' : '/#contact'}
+              onClick={home ? (event) => goTo(event, 'contact') : undefined}
               variant="outline"
               className="px-6 py-3"
             >
@@ -137,8 +138,8 @@ export default function Header() {
                   transition={{ delay: 0.08 + index * 0.06, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
                 >
                   <a
-                    href={`#${link.id}`}
-                    onClick={(event) => goTo(event, link.id)}
+                    href={home ? `#${link.id}` : `/#${link.id}`}
+                    onClick={home ? (event) => goTo(event, link.id) : undefined}
                     className="flex items-baseline gap-5 border-b border-white/10 py-4"
                   >
                     <span className="font-mono text-[11px] uppercase tracking-[0.22em] sm:text-xs text-champagne/70">0{index + 1}</span>
@@ -152,7 +153,11 @@ export default function Header() {
                 transition={{ delay: 0.42, duration: 0.6 }}
                 className="mt-10"
               >
-                <MagneticButton href="#contact" onClick={(event) => goTo(event, 'contact')} variant="gold">
+                <MagneticButton
+                  href={home ? '#contact' : '/#contact'}
+                  onClick={home ? (event) => goTo(event, 'contact') : undefined}
+                  variant="gold"
+                >
                   Start a Conversation
                 </MagneticButton>
               </motion.div>

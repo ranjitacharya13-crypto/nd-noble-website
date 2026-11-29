@@ -20,6 +20,9 @@ import Partners from './components/Partners.jsx';
 import WhyNoble from './components/WhyNoble.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
+import ProgrammePage from './pages/ProgrammePage.jsx';
+import InsightPage from './pages/InsightPage.jsx';
+import { resolveRoute } from './data/routes.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -42,7 +45,7 @@ function IntroCurtain() {
 
   useEffect(() => {
     if (!visible) return undefined;
-    const timer = window.setTimeout(() => setVisible(false), 500);
+    const timer = window.setTimeout(() => setVisible(false), 300);
     return () => window.clearTimeout(timer);
   }, [visible]);
 
@@ -53,7 +56,7 @@ function IntroCurtain() {
           className="fixed inset-0 z-[90] flex flex-col items-center justify-center bg-navy-deep text-ivory"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           aria-hidden="true"
         >
           <motion.div
@@ -140,11 +143,19 @@ function Site() {
   );
 }
 
-export default function App() {
+export default function App({ route: routeProp }) {
+  const route =
+    routeProp ??
+    resolveRoute(typeof window === 'undefined' ? '/' : window.location.pathname);
+
+  let page = <Site />;
+  if (route.type === 'programme') page = <ProgrammePage programme={route.data} />;
+  if (route.type === 'insight') page = <InsightPage article={route.data} />;
+
   return (
     <MotionConfig reducedMotion="user">
       <ScrollProvider>
-        <Site />
+        {page}
       </ScrollProvider>
     </MotionConfig>
   );

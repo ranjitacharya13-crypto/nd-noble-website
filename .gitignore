@@ -17,6 +17,9 @@ dist-ssr
 .env.*
 !.env.example
 
+# Local audit evidence (contains local credential paths and large screenshots)
+.seo-audit/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

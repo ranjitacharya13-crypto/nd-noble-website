@@ -70,6 +70,13 @@ function ServiceRow({ service, index }) {
           >
             Enquire about this programme
           </ArrowLink>
+          {service.programmeSlug && (
+            <div className="mt-5">
+              <ArrowLink href={`/programmes/${service.programmeSlug}/`}>
+                View programme details
+              </ArrowLink>
+            </div>
+          )}
         </div>
       </div>
 
@@ -78,11 +85,15 @@ function ServiceRow({ service, index }) {
           <ImageReveal
             src={service.imagePrimary}
             alt={service.altPrimary}
+            width={service.primarySize?.width}
+            height={service.primarySize?.height}
             className="w-full"
           />
           <ImageReveal
             src={service.imageSecondary}
             alt={service.altSecondary}
+            width={service.secondarySize?.width}
+            height={service.secondarySize?.height}
             className="w-[78%] self-start"
           />
 

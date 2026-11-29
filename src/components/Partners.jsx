@@ -11,6 +11,8 @@ function PartnerLogo({ partner, interactive = true, className = '' }) {
     <img
       src={partner.logo}
       alt={`${partner.name} logo`}
+      width={partner.logoSize?.width}
+      height={partner.logoSize?.height}
       loading="lazy"
       className={`h-full w-auto max-h-full max-w-full object-contain ${className}`.trim()}
     />
@@ -59,6 +61,8 @@ function MarqueeLogo({ partner, duplicate = false }) {
       src={partner.logo}
       alt={duplicate ? '' : `${partner.name} logo`}
       aria-hidden={duplicate || undefined}
+      width={partner.logoSize?.width}
+      height={partner.logoSize?.height}
       loading="lazy"
       draggable="false"
       className="h-10 w-auto max-h-10 max-w-[8.5rem] object-contain sm:h-12 sm:max-h-12 sm:max-w-[10rem] lg:h-14 lg:max-h-14 lg:max-w-[11.5rem]"

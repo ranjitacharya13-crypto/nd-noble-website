@@ -71,7 +71,7 @@ export default function Hero() {
         muted
         loop
         playsInline
-        preload="auto"
+        preload="metadata"
         aria-hidden="true"
         tabIndex={-1}
       />
@@ -119,7 +119,7 @@ export default function Hero() {
           <div className="mt-12 flex flex-col gap-10 lg:mt-12 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-xl">
               <motion.p
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ opacity: 1, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, delay: 1.45, ease: [0.22, 1, 0.36, 1] }}
                 className="text-base font-light leading-[1.85] text-ivory/75 sm:text-lg"

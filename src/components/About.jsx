@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import WheelMark from './WheelMark.jsx';
 import { Counter, ImageReveal, Reveal, RevealText, SectionLabel } from './ui/index.jsx';
-import { photos, stats } from '../data/site.js';
+import { imageSizes, photos, stats } from '../data/site.js';
 
 export default function About() {
   const reduced = useReducedMotion();
@@ -85,11 +85,15 @@ export default function About() {
               <ImageReveal
                 src={photos.workshop}
                 alt="ND-NOBLE workshop photograph"
+                width={imageSizes.workshop.width}
+                height={imageSizes.workshop.height}
                 className="w-[86%] self-end sm:w-[82%] lg:w-[88%]"
               />
               <ImageReveal
                 src={photos.auditorium}
                 alt="ND-NOBLE auditorium programme photograph"
+                width={imageSizes.auditorium.width}
+                height={imageSizes.auditorium.height}
                 className="w-[62%] sm:w-[52%]"
               />
             </div>

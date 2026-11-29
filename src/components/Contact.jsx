@@ -5,27 +5,19 @@ import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/f
 import WheelMark from './WheelMark.jsx';
 import { MagneticButton, Reveal, RevealText, SectionLabel } from './ui/index.jsx';
 import { sendEnquiry } from '../lib/enquiry.js';
+import { ORGANIZATION, programmes } from '../data/content.js';
 
-const PROGRAMMES = [
-  'Life Skill Training',
-  'English Communication Training',
-  'Corporate Life Skills',
-  'Outbound and Adventure Training',
-  'Career Counselling',
-  'Employability and Placement Training',
-  'HR and Recruitment Assignment',
-  'Faculty Development Training',
-];
+const PROGRAMMES = programmes.map((programme) => programme.title);
 
-// Approved profile URLs have not been supplied. Replace these named placeholders
-// with the real ND-NOBLE destinations before publishing.
+// A verified Facebook profile URL has not been supplied. The placeholder is
+// intentionally excluded from structured data and remains owner-action only.
 const SOCIAL_URL_PLACEHOLDER = '#';
 
 const SOCIAL_URLS = {
-  linkedin: 'https://www.linkedin.com/in/nelson-dcruz-3857772b?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-  instagram: 'https://www.instagram.com/nd_noble?cnvx=MmdlN2FqZXRsbDk4',
+  linkedin: ORGANIZATION.founder.linkedIn,
+  instagram: ORGANIZATION.social.instagram,
   facebook: SOCIAL_URL_PLACEHOLDER,
-  youtube: 'https://youtube.com/@nd-noble5?si=2dNvQn5CBwSgSt5F',
+  youtube: ORGANIZATION.social.youtube,
 };
 
 const socials = [
@@ -39,18 +31,23 @@ const details = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'mail.nelsondcruz@gmail.com',
+    value: ORGANIZATION.email,
     note: 'CONTACT EMAIL',
-    href: 'mailto:mail.nelsondcruz@gmail.com',
+    href: `mailto:${ORGANIZATION.email}`,
   },
   {
     icon: Phone,
     label: 'Phone',
-    value: '+91 97511 33577',
+    value: ORGANIZATION.telephone,
     note: 'CONTACT NUMBER',
-    href: 'tel:+919751133577',
+    href: `tel:${ORGANIZATION.telephone.replace(/\s/g, '')}`,
   },
-  { icon: MapPin, label: 'Location', value: 'Coimbatore, Tamil Nadu, India', note: 'OUR LOCATION' },
+  {
+    icon: MapPin,
+    label: 'Location',
+    value: `${ORGANIZATION.address.addressLocality}, ${ORGANIZATION.address.addressRegion}, India`,
+    note: 'OUR LOCATION',
+  },
 ];
 
 export default function Contact() {
@@ -179,19 +176,19 @@ export default function Contact() {
                 <label htmlFor="name" className="font-mono text-[11px] uppercase tracking-[0.2em] sm:text-xs text-ivory/55">
                   Full Name
                 </label>
-                <input id="name" name="name" type="text" required placeholder="Your name" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
+                <input id="name" name="name" type="text" autoComplete="name" required placeholder="Your name" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
               </div>
               <div>
                 <label htmlFor="email" className="font-mono text-[11px] uppercase tracking-[0.2em] sm:text-xs text-ivory/55">
                   Email Address
                 </label>
-                <input id="email" name="email" type="email" required placeholder="you@organization.com" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
+                <input id="email" name="email" type="email" autoComplete="email" required placeholder="you@organization.com" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
               </div>
               <div>
                 <label htmlFor="organization" className="font-mono text-[11px] uppercase tracking-[0.2em] sm:text-xs text-ivory/55">
                   Organization
                 </label>
-                <input id="organization" name="organization" type="text" placeholder="Optional" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
+                <input id="organization" name="organization" type="text" autoComplete="organization" placeholder="Optional" className="w-full border-0 border-b border-white/20 bg-transparent py-3 text-base text-ivory outline-none transition-colors duration-300 placeholder:text-ivory/40 focus:border-champagne mt-2 sm:text-[1rem]" />
               </div>
               <div>
                 <label htmlFor="interest" className="font-mono text-[11px] uppercase tracking-[0.2em] sm:text-xs text-ivory/55">
@@ -249,7 +246,6 @@ export default function Contact() {
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.5 }}
                   role={status === 'error' ? 'alert' : 'status'}
-                  aria-live="polite"
                   className={`mt-8 flex items-start gap-4 border p-5 ${
                     status === 'error'
                       ? 'border-red-300/40 bg-red-300/10'

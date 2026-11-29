@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import WheelMark from './WheelMark.jsx';
 import { ImageReveal, Reveal, RevealText, SectionLabel } from './ui/index.jsx';
-import { photos } from '../data/site.js';
+import { imageSizes, photos } from '../data/site.js';
 
 const highlights = [
   'L&D Consultant',
@@ -47,11 +47,15 @@ export default function Founder() {
               <ImageReveal
                 src={photos.training}
                 alt="Nelson Dcruz professional training photograph"
+                width={imageSizes.training.width}
+                height={imageSizes.training.height}
                 className="w-[86%] sm:w-[82%] lg:w-[88%]"
               />
               <ImageReveal
                 src={photos.classroom}
                 alt="ND-NOBLE learning session photograph"
+                width={imageSizes.classroom.width}
+                height={imageSizes.classroom.height}
                 className="w-[62%] self-end sm:w-[52%]"
               />
             </div>
