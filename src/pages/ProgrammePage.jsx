@@ -52,7 +52,7 @@ export default function ProgrammePage({ programme }) {
               </p>
               <div className="mt-10 flex flex-wrap items-center gap-6">
                 <MagneticButton href="/#contact" variant="gold">
-                  Enquire about this programme
+                  {programme.enquiryCta ?? 'Enquire about this programme'}
                 </MagneticButton>
                 <a
                   href="/#expertise"

@@ -191,6 +191,21 @@ Every change in this session follows: investigate → identify → prioritize �
 | Test status | `npm run build`, `npm run lint`, all six validators, indexability audit, production remote check, browser interaction check and post-deploy Lighthouse passed. Deployment `d757213a-5cce-4792-8b68-d6ffe01f7843` / version `e34ad09f-c406-4da2-b761-2fd6b5c28c4b`. |
 | Classification | PASSED |
 
+## Change 14 — Align verified programme search intent and FAQ schema with observed SERPs
+
+| Field | Detail |
+|---|---|
+| Problem | Live Google captures showed ND Noble absent for six priority service searches, while local competitors used location-qualified titles, deeper explanations, internal topic links, FAQ markup and business-profile surfaces. |
+| Root cause | Existing programme metadata and introductions did not consistently express the verified service-plus-location intent; visible FAQs were not represented in structured data; CTAs were generic. |
+| Files affected | `src/data/content.js`, `src/pages/ProgrammePage.jsx`, `src/lib/seo.js`, `ND_NOBLE_GOOGLE_RANKING_TRACKER.md` |
+| Proposed change | Add explicit `targetKeyword`, `searchIntent` and programme-specific `enquiryCta` fields; use verified location-qualified copy in short descriptions, meta titles and meta descriptions; add one evidence-aligned FAQ per programme; render the CTA; add FAQPage schema from existing visible FAQs only. |
+| Expected improvement | Clearer commercial intent and machine-readable FAQ context. No ranking, traffic or rich-result guarantee is made. |
+| Visual risk | Low; only existing typography and section styles were reused. No design, image, animation or navigation change. |
+| Functional risk | None; CTAs continue to use the existing contact anchor and no business logic changed. |
+| Rollback | Restore the previous source files from commit `ddf276e` and roll back Worker version `e34ad09f-c406-4da2-b761-2fd6b5c28c4b` if authorized. |
+| Test status | `npm run build`, `npm run lint`, six local validators, post-deploy indexability audit, production remote check, browser interaction check and mobile/desktop Lighthouse PASSED. Current version `67290dbc-6bb5-47b4-ab6c-ef255255a787`. |
+| Classification | PASSED |
+
 ## Explicitly rejected / deferred changes
 
 | Item | Decision | Reason |

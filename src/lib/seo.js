@@ -141,6 +141,19 @@ export function getPageJsonLd(route) {
           url: meta.url,
           isPartOf: { '@id': `${meta.url}#webpage` },
         },
+        {
+          '@type': 'FAQPage',
+          '@id': `${meta.url}#faq`,
+          mainEntity: p.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: faq.answer,
+            },
+          })),
+          isPartOf: { '@id': `${meta.url}#webpage` },
+        },
       ],
     };
   }

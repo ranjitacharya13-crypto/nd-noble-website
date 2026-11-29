@@ -294,3 +294,20 @@ No DNS, SSL, HTTPS redirect, WWW routing, HSTS, Worker binding or EduNova/EduNov
 | New insight publication | No owner factual approval | REQUIRES OWNER ACTION |
 
 No unresolved issue is hidden. Every unavailable dataset and owner-dependent decision is listed above.
+
+---
+
+## 12. Visibility-phase addendum (`2026-11-29`)
+
+A separate evidence tracker was created at `ND_NOBLE_GOOGLE_RANKING_TRACKER.md` after live SERP and competitor comparison. It records the six priority queries, exact GSC no-data states, 14-URL indexing register, competitor observations, owner-approval outreach list and the newer Worker version.
+
+| Item | Value |
+|---|---|
+| New Worker version | `67290dbc-6bb5-47b4-ab6c-ef255255a787` |
+| Rollback version | `e34ad09f-c406-4da2-b761-2fd6b5c28c4b` |
+| New changes | Verified programme intent/target keyword fields, location-qualified metadata, one added FAQ per programme, programme-specific enquiry CTA and FAQPage structured data |
+| New indexing requests | `0` |
+| Live SERP result | ND Noble still absent from all six captured target SERPs; no ranking improvement claimed |
+| GSC result | Performance and Page indexing still `Processing data` / `No data`; field CWV still unavailable |
+
+This addendum does not replace the Week 0 baseline above; it extends it with measured post-deployment evidence.
