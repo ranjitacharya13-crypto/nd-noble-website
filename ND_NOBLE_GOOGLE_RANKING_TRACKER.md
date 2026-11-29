@@ -6,6 +6,21 @@ Property: `sc-domain:ndnoble.com`
 Production: `https://ndnoble.com/` · Worker `nd-noble-website`  
 Status values: `PASSED`, `FAILED`, `BLOCKED`, `NOT TESTED`, `REQUIRES OWNER ACTION`
 
+## 0. 2026-11-29 implementation update
+
+Safe repository-level brand visibility improvements were implemented and deployed to the existing Worker.
+
+| Area | Completed change | Evidence |
+|---|---|---|
+| Machine-readable brand identity | Normalized Organization and WebSite names to `ND Noble`; retained `ND—NOBLE` as the stylized legal/display form and `NDNoble` as an alternate | `src/data/content.js`, `src/lib/seo.js`, `index.html` |
+| Homepage metadata | Updated title to `ND Noble | Corporate Training & Professional Development in Coimbatore` and aligned description, OG, Twitter and robots metadata | `.seo-audit/visibility-validate.json`, `.seo-audit/visibility-remote-postdeploy.txt` |
+| Prerendering | Every route now receives shared robots, site-name and Twitter-card metadata during static generation | `scripts/prerender.js` |
+| Structured data | Validated consistent Organization, WebSite, WebPage, BreadcrumbList, Service, FAQPage and Article graphs across all applicable routes | `.seo-audit/visibility-validate-schema.json`, `.seo-audit/visibility-validate-all-pages.json` |
+| Favicon | Existing 64×64 square ND Noble SVG preserved and served successfully; no generic replacement made | `public/favicon.svg`, remote verification |
+| Production deployment | Version `936bfc37-da7f-4acb-9cd5-70ebd478aa2c` deployed to `nd-noble-website` | `npx wrangler deploy` output |
+
+Validation after deployment: build PASSED, lint PASSED, schema PASSED, assets PASSED, all-page validation PASSED, remote SEO verification `seoOk: true`, and indexability audit `14/14` with zero failures. Google indexing, rankings and GSC metrics remain external states and are not claimed as changed by this deployment.
+
 This tracker separates **live Google observations** from **authenticated GSC metrics**. No ranking, traffic, volume, difficulty, CTR, impression, position, backlink-authority or field-Core-Web-Vitals value is invented. Where Google data is unavailable, the exact state is recorded.
 
 ---

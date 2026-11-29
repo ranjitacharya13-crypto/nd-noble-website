@@ -2,6 +2,20 @@ import { HOME_SEO, ORGANIZATION, insights, programmes } from '../data/content.js
 
 const ORG_ID = `${ORGANIZATION.url}#organization`;
 const WEBSITE_ID = `${ORGANIZATION.url}#website`;
+const normalizeBrand = (value) =>
+  String(value)
+    .replace(/ND[—-]NOBLE/g, ORGANIZATION.name)
+    .replace(/NDâ€”NOBLE/g, ORGANIZATION.name);
+
+const sharedMeta = (meta) => ({
+  ...meta,
+  title: normalizeBrand(meta.title),
+  description: normalizeBrand(meta.description),
+  imageAlt: normalizeBrand(meta.imageAlt),
+  siteName: ORGANIZATION.name,
+  robots: 'index, follow, max-image-preview:large',
+  twitterCard: 'summary_large_image',
+});
 
 function organizationNode() {
   return {
@@ -73,12 +87,12 @@ function breadcrumbNode(items, pageUrl) {
 }
 
 export function getPageMeta(route) {
-  if (route.type === 'home') return { ...HOME_SEO, ogType: 'website' };
+  if (route.type === 'home') return sharedMeta({ ...HOME_SEO, ogType: 'website' });
 
   if (route.type === 'programme') {
     const p = programmes.find((item) => item.slug === route.data.slug);
     const url = `${ORGANIZATION.url}programmes/${p.slug}/`;
-    return {
+    return sharedMeta({
       title: p.metaTitle,
       description: p.metaDescription,
       url,
@@ -87,13 +101,13 @@ export function getPageMeta(route) {
       imageWidth: p.image.size.width,
       imageHeight: p.image.size.height,
       ogType: 'website',
-    };
+    });
   }
 
   const article = insights.find((item) => item.slug === route.data.slug);
   const url = `${ORGANIZATION.url}insights/${article.slug}/`;
-  return {
-    title: `${article.title} | ND-NOBLE Insights`,
+  return sharedMeta({
+    title: `${article.title} | ND Noble Insights`,
     description: article.excerpt,
     url,
     image: `${ORGANIZATION.url}${article.image.replace(/^\//, '')}`,
@@ -101,7 +115,7 @@ export function getPageMeta(route) {
     imageWidth: article.imageSize.width,
     imageHeight: article.imageSize.height,
     ogType: 'article',
-  };
+  });
 }
 
 export function getPageJsonLd(route) {
@@ -135,7 +149,7 @@ export function getPageJsonLd(route) {
           '@type': 'Service',
           '@id': serviceId,
           name: p.title,
-          description: p.short,
+          description: normalizeBrand(p.short),
           serviceType: p.title,
           provider: { '@id': ORG_ID },
           url: meta.url,

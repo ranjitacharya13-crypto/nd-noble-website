@@ -1,12 +1,12 @@
 import { approachSteps, imageSizes, news, photos } from './site.js';
 
 export const ORGANIZATION = {
-  name: 'ND-NOBLE',
+  name: 'ND Noble',
   legalStyle: 'ND—NOBLE',
-  alternateNames: ['ND Noble', 'ND—NOBLE'],
+  alternateNames: ['ND—NOBLE', 'NDNoble'],
   url: 'https://ndnoble.com/',
   description:
-    'ND-NOBLE offers corporate training, soft skills, communication, employability, faculty development and outbound training in Coimbatore for individuals and organizations.',
+    'ND Noble offers corporate training, soft skills, communication, employability, faculty development and outbound training in Coimbatore for individuals and organizations.',
   email: 'mail.nelsondcruz@gmail.com',
   telephone: '+91 97511 33577',
   address: {
@@ -25,11 +25,11 @@ export const ORGANIZATION = {
 };
 
 export const HOME_SEO = {
-  title: 'ND-NOBLE | Training & Consultancy in Coimbatore',
+  title: 'ND Noble | Corporate Training & Professional Development in Coimbatore',
   description: ORGANIZATION.description,
   url: ORGANIZATION.url,
   image: `${ORGANIZATION.url}images/WhatsApp%20Image%202026-11-25%20at%201.15.43%20PM.jpeg`,
-  imageAlt: 'ND-NOBLE professional training session',
+  imageAlt: 'ND Noble professional training session',
   imageWidth: 1600,
   imageHeight: 1200,
 };

@@ -38,6 +38,20 @@ function applyHead(template, route) {
 
   html = replaceOnce(
     html,
+    /(<meta\s+name="robots"[^>]*content=")[^"]*(")/i,
+    `$1${escapeAttribute(meta.robots ?? 'index, follow, max-image-preview:large')}$2`,
+    'robots',
+  );
+
+  html = replaceOnce(
+    html,
+    /(<meta\s+property="og:site_name"[^>]*content=")[^"]*(")/i,
+    `$1${escapeAttribute(meta.siteName ?? 'ND Noble')}$2`,
+    'og:site_name',
+  );
+
+  html = replaceOnce(
+    html,
     /(<meta\s+name="description"[^>]*content=")[^"]*(")/i,
     `$1${escapeAttribute(meta.description)}$2`,
     'meta description',
@@ -132,6 +146,13 @@ function applyHead(template, route) {
     /(<meta\s+name="twitter:image:alt"[^>]*content=")[^"]*(")/i,
     `$1${escapeAttribute(meta.imageAlt)}$2`,
     'twitter:image:alt',
+  );
+
+  html = replaceOnce(
+    html,
+    /(<meta\s+name="twitter:card"[^>]*content=")[^"]*(")/i,
+    `$1${escapeAttribute(meta.twitterCard ?? 'summary_large_image')}$2`,
+    'twitter:card',
   );
 
   html = replaceOnce(
