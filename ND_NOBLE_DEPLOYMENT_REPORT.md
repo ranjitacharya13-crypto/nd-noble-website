@@ -6,7 +6,7 @@ Production domain: `https://ndnoble.com/`
 Worker: `nd-noble-website`  
 Config: `wrangler.jsonc` (unchanged bindings)
 
-> **Post-audit status (2026-11-29):** The indexability audit found no bad deploy; all 14 production URLs passed HTTP, canonical, robots, prerendering, Googlebot-simulation, internal-link and structured-data checks. A genuine Lighthouse image-dimension defect was therefore fixed and deployed to the existing Worker `nd-noble-website`. That image-dimension release was superseded on `2026-11-29` by the 30-day growth content release. Current deployment: `d757213a-5cce-4792-8b68-d6ffe01f7843`; current version: `e34ad09f-c406-4da2-b761-2fd6b5c28c4b`; created `2026-11-29T12:32:50.536932Z`. Rollback reference: `e02a77a5-5069-4334-b671-2a56e89f093a` / `3025d958-5545-4352-9994-d2d6676f6c50`. Post-deploy audit remains `indexableCount: 14`, `failedCount: 0`; Lighthouse `unsized-images` is score `1` with `0` items on mobile and desktop. See `ND_NOBLE_30_DAY_GROWTH_TRACKER.md` and `ND_NOBLE_ZERO_BLOCKER_FINAL_REPORT.md`.
+> **Current status (2026-11-29):** The latest scoped release is Worker version `12e5fae1-522d-46dc-800c-88654f2ca2a7`, created `2026-11-29T13:56:19.689Z`, with `936bfc37-da7f-4acb-9cd5-70ebd478aa2c` as the rollback reference. All 14 production URLs still pass the indexability, canonical, robots, prerendering, internal-link and structured-data checks. The release removes the unverified Facebook placeholder link; no external profile was changed.
 
 ## 1. Authorization and scope
 
@@ -83,7 +83,7 @@ No rollback was performed.
 
 ## 7. Repository state
 
-All changes remain uncommitted and unpushed on `seo/technical-foundation`. `.seo-audit/` is gitignored. No destructive Git command was used.
+The deployment source and documentation are committed and pushed on `seo/technical-foundation`. `.seo-audit/` is gitignored. No destructive Git command was used.
 
 ## 8. Classification
 
@@ -95,7 +95,7 @@ All changes remain uncommitted and unpushed on `seo/technical-foundation`. `.seo
 | Sitemap/robots/header verification | PASSED |
 | Scope compliance | PASSED |
 | GSC actions and field data | BLOCKED / NOT TESTED |
-| Commit / push / rollback | NOT PERFORMED |
+| Commit / push / rollback | Commit/push completed; rollback not performed |
 
 ## 8. Current scoped release addendum — 2026-11-29
 
