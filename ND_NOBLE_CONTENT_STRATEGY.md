@@ -118,3 +118,7 @@ After real GSC data exists, review query-to-page alignment monthly. Update one p
 | Unsupported-claim exclusion from new pages | PASSED |
 | Owner-dependent facts and permissions | REQUIRES OWNER ACTION |
 | Editorial performance from GSC data | NOT TESTED; no authorized data |
+
+## Current release note — 2026-11-29
+
+The content routes and programme-page implementation were preserved. The latest release only removed the unverified Facebook placeholder from the contact UI and redeployed the existing content set as Worker version `12e5fae1-522d-46dc-800c-88654f2ca2a7`. No new article was published and no external content was approved.

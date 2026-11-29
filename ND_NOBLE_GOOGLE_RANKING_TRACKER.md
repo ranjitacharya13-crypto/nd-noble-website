@@ -48,6 +48,10 @@ The last authenticated evidence remains the Week 0 record: homepage indexed with
 
 The remaining blocker is Google-side recrawl/entity discovery, not a current production indexability defect. Owner-authenticated GSC access is required to inspect the live URL and request history. Continue only with owner-approved profile consistency and legitimate authority work: verify Google Business Profile ownership, align official LinkedIn/Instagram/YouTube details, resolve the Facebook placeholder only with an authorized URL, and obtain permission for institutional or directory mentions.
 
+## Mission completion addendum — 2026-11-29
+
+The visible Facebook `#` placeholder was removed from the contact UI; no Facebook URL was invented. The change was deployed as Worker version `12e5fae1-522d-46dc-800c-88654f2ca2a7`, with `936bfc37-da7f-4acb-9cd5-70ebd478aa2c` as the rollback reference. Build, lint, schema, all-page, asset, indexability and remote checks passed. This does not change the Google-dependent status: current GSC crawl, canonical, indexing history, rankings and performance metrics remain unverified.
+
 ## 0. 2026-11-29 implementation update
 
 Safe repository-level brand visibility improvements were implemented and deployed to the existing Worker.

@@ -10,3 +10,7 @@
 | `ND Noble professional development` | Branded informational/commercial | `/` and relevant programme routes | Page content and metadata support the topic |
 
 No duplicate spelling-variant pages or hidden keyword text were created.
+
+## Measurement note
+
+These are intent-to-page mappings, not search-volume or ranking claims. Current branded SERP captures did not show the official domain in the inspected first-page results. GSC query and position data remain unavailable until the owner authenticates the Search Console property.

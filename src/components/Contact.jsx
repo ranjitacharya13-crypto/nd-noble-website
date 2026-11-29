@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { AlertCircle, Check, Mail, MapPin, Phone, Send } from 'lucide-react';
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa6';
+import { FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa6';
 import WheelMark from './WheelMark.jsx';
 import { MagneticButton, Reveal, RevealText, SectionLabel } from './ui/index.jsx';
 import { sendEnquiry } from '../lib/enquiry.js';
@@ -9,21 +9,15 @@ import { ORGANIZATION, programmes } from '../data/content.js';
 
 const PROGRAMMES = programmes.map((programme) => programme.title);
 
-// A verified Facebook profile URL has not been supplied. The placeholder is
-// intentionally excluded from structured data and remains owner-action only.
-const SOCIAL_URL_PLACEHOLDER = '#';
-
 const SOCIAL_URLS = {
   linkedin: ORGANIZATION.founder.linkedIn,
   instagram: ORGANIZATION.social.instagram,
-  facebook: SOCIAL_URL_PLACEHOLDER,
   youtube: ORGANIZATION.social.youtube,
 };
 
 const socials = [
   { label: 'LinkedIn', href: SOCIAL_URLS.linkedin, Icon: FaLinkedinIn },
   { label: 'Instagram', href: SOCIAL_URLS.instagram, Icon: FaInstagram },
-  { label: 'Facebook', href: SOCIAL_URLS.facebook, Icon: FaFacebookF },
   { label: 'YouTube', href: SOCIAL_URLS.youtube, Icon: FaYoutube },
 ];
 
@@ -146,8 +140,8 @@ export default function Contact() {
                       href={href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={label === 'Facebook' ? `${label} — placeholder link` : label}
-                      title={label === 'Facebook' ? `${label} (placeholder link)` : label}
+                      aria-label={label}
+                      title={label}
                       className="group inline-flex h-10 w-10 items-center justify-center border border-white/12 text-ivory/55 transition-[color,border-color,background-color,transform] duration-500 ease-editorial hover:-translate-y-0.5 hover:border-champagne/45 hover:bg-champagne/10 hover:text-champagne focus-visible:border-champagne/60 focus-visible:text-champagne sm:h-11 sm:w-11"
                     >
                       <Icon

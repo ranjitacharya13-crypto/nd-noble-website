@@ -96,3 +96,17 @@ All changes remain uncommitted and unpushed on `seo/technical-foundation`. `.seo
 | Scope compliance | PASSED |
 | GSC actions and field data | BLOCKED / NOT TESTED |
 | Commit / push / rollback | NOT PERFORMED |
+
+## 8. Current scoped release addendum — 2026-11-29
+
+The latest release removes the visible unverified Facebook `#` placeholder from the contact UI. It does not add a Facebook profile or modify external accounts.
+
+| Field | Value |
+|---|---|
+| Current version | `12e5fae1-522d-46dc-800c-88654f2ca2a7` |
+| Created | `2026-11-29T13:56:19.689Z` |
+| Previous version / rollback reference | `936bfc37-da7f-4acb-9cd5-70ebd478aa2c` |
+| Build/lint/validators | Passed |
+| Live remote verification | `seoOk: true`; homepage, robots, sitemap and favicon HTTP 200 |
+| Indexability | `14/14`, zero failures |
+| Git state | Commit and push completed after documentation update |
