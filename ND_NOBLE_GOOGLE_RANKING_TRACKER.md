@@ -6,6 +6,48 @@ Property: `sc-domain:ndnoble.com`
 Production: `https://ndnoble.com/` · Worker `nd-noble-website`  
 Status values: `PASSED`, `FAILED`, `BLOCKED`, `NOT TESTED`, `REQUIRES OWNER ACTION`
 
+## Post-deployment verification — 2026-11-29
+
+Deployment under test: Worker version `936bfc37-da7f-4acb-9cd5-70ebd478aa2c`, commit `494fadc`. Verification was read-only.
+
+### Production verification
+
+| Check | Result | Evidence |
+|---|---|---|
+| Homepage HTTP response | `200 text/html` | `verify-production-remote.mjs` |
+| All 14 canonical routes | `14/14` indexable; `0` failures | `audit-indexability.mjs` |
+| Homepage title | `ND Noble | Corporate Training & Professional Development in Coimbatore` | Live production HTML |
+| Description | `ND Noble offers corporate training, soft skills, communication, employability, faculty development and outbound training in Coimbatore for individuals and organizations.` | Live production HTML |
+| Canonical | `https://ndnoble.com/` | Live production HTML |
+| Robots | `index, follow, max-image-preview:large` | Live production HTML |
+| JSON-LD | Valid single graph: `Organization`, `WebSite`, `WebPage` | Remote verification `seoOk: true` |
+| Sitemap | HTTP 200; 14 canonical URLs | Remote verification |
+| Favicon | HTTP 200; `image/svg+xml`; existing square ND Noble SVG | `https://ndnoble.com/favicon.svg` |
+
+### Fresh branded SERP capture
+
+Capture date: `2026-11-29`; Google context: India, Coimbatore/Tamil Nadu; desktop browser; no advertisements clicked. “Not observed” means the official domain was not visible in the captured first-page results, not that a ranking of zero was measured.
+
+| Query | Official `ndnoble.com` observed? | Actual visible observation |
+|---|---|---|
+| `ndnoble` | No | Google suggested `noble`; visible results included ND Noble Deal Property Solution on Facebook, Barnes/Noble-related Instagram and unrelated results |
+| `ND Noble` | No | Google suggested `AND Noble`; no official ND Noble result was visible in the captured page |
+| `ND Noble Coimbatore` | No | Google suggested `AND Noble Coimbatore`; local results showed Noble Hardware & Machinery Mart, i-Noble and Noble Mission Public School |
+| `ndnoble.com` | No | Google suggested `nnoble.com`; first visible relevant result was the founder’s `nd_noble` Instagram profile, not the official domain |
+| `ND Noble corporate training` | No | Google suggested `AND Noble corporate training`; results centered on Nehru/NOBLE outbound training, Justdial and NobleProg; official domain absent |
+
+The five fresh captures show no official-domain result. This is consistent with the Week 0 branded baseline; no ranking improvement is claimed.
+
+### GSC post-deployment state
+
+The shared browser was not authenticated to Search Console. Navigating to the `sc-domain:ndnoble.com` property redirected to the public Search Console “Start now” page. Current indexing status, Google-selected canonical, last crawl date, old GoDaddy snapshot status, request history, impressions, clicks, CTR and average position could not be freshly verified.
+
+The last authenticated evidence remains the Week 0 record: homepage indexed with the old GoDaddy parking snapshot, last crawl `5 Nov 2026, 21:58:11`, and 13 other URLs unknown. No repeated indexing request was submitted.
+
+### Remaining blocker and safe next actions
+
+The remaining blocker is Google-side recrawl/entity discovery, not a current production indexability defect. Owner-authenticated GSC access is required to inspect the live URL and request history. Continue only with owner-approved profile consistency and legitimate authority work: verify Google Business Profile ownership, align official LinkedIn/Instagram/YouTube details, resolve the Facebook placeholder only with an authorized URL, and obtain permission for institutional or directory mentions.
+
 ## 0. 2026-11-29 implementation update
 
 Safe repository-level brand visibility improvements were implemented and deployed to the existing Worker.

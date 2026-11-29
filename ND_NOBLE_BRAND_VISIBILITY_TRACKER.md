@@ -18,3 +18,11 @@ Re-capture the five priority branded searches weekly and record only visible res
 ## Owner actions
 
 Confirm and align the official Google Business Profile, LinkedIn, Instagram and YouTube details. Provide an authorized Facebook URL or leave it excluded. Approve genuine institutional mentions and directory listings before any external action.
+
+## Post-deployment verification — 2026-11-29
+
+The live deployment was verified at Worker version `936bfc37-da7f-4acb-9cd5-70ebd478aa2c` / commit `494fadc`. All 14 routes returned valid crawlable HTML and passed the remote indexability audit. The homepage served the new `ND Noble` title, description, canonical, robots directive and valid Organization/WebSite/WebPage graph. Favicon, robots and sitemap returned HTTP 200.
+
+Fresh Google captures for `ndnoble`, `ND Noble`, `ND Noble Coimbatore`, `ndnoble.com` and `ND Noble corporate training` did not show the official domain on the captured first page. Google continued to suggest `noble`, `AND Noble`, `nnoble.com` or related interpretations. This is not treated as a numeric ranking.
+
+GSC could not be verified because the shared browser redirected the property URL to the public Search Console “Start now” page. Current crawl date, Google-selected canonical, old GoDaddy snapshot status and indexing-request history remain unverified. No repeat indexing request was submitted and no Google metrics were fabricated.
