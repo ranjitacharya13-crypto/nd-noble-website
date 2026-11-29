@@ -3,12 +3,16 @@
 Date: 2026-11-29  
 Branch: `seo/technical-foundation`  
 Production: `https://ndnoble.com/` · Worker `nd-noble-website`  
-Current deployment: `e02a77a5-5069-4334-b671-2a56e89f093a`  
-Current version: `3025d958-5545-4352-9994-d2d6676f6c50`  
-Created: `2026-11-29T12:04:12.067799Z`  
-Rollback reference: deployment `a4d46ead-7bfc-4c58-88ab-23ff94117b9a`, version `b9288318-7601-468c-a4ac-f3ea4d62fdcd`
+Original technical-fix deployment: `e02a77a5-5069-4334-b671-2a56e89f093a`<br>
+Original technical-fix version: `3025d958-5545-4352-9994-d2d6676f6c50`<br>
+Current deployment: `d757213a-5cce-4792-8b68-d6ffe01f7843`<br>
+Current version: `e34ad09f-c406-4da2-b761-2fd6b5c28c4b`<br>
+Created: `2026-11-29T12:32:50.536932Z`<br>
+Rollback reference: deployment `e02a77a5-5069-4334-b671-2a56e89f093a`, version `3025d958-5545-4352-9994-d2d6676f6c50`
 
 Status values used below: `PASSED`, `FAILED`, `BLOCKED`, `NOT TESTED`, `REQUIRES OWNER ACTION`.
+
+> **30-day growth update (2026-11-29):** Authenticated GSC now shows the sitemap with `14` discovered pages. All 14 URLs were re-inspected; indexing remains `1 / 14`, with the same stale GoDaddy homepage crawl. Content improvements were added to all eight programme pages and deployed as `d757213a-5cce-4792-8b68-d6ffe01f7843` / `e34ad09f-c406-4da2-b761-2fd6b5c28c4b`. Lighthouse `unsized-images` is score `1` with `0` items, so there is no remaining image-dimension finding. Full weekly metrics, keyword map, editorial calendar and profile audit are in `ND_NOBLE_30_DAY_GROWTH_TRACKER.md`.
 
 ## 1. Executive conclusion
 
@@ -178,13 +182,13 @@ All final gates passed after the fix and before deployment:
 | Field | Value |
 |---|---|
 | Worker | `nd-noble-website` |
-| Deployment ID | `e02a77a5-5069-4334-b671-2a56e89f093a` |
-| Version ID | `3025d958-5545-4352-9994-d2d6676f6c50` |
-| Created | `2026-11-29T12:04:12.067799Z` |
+| Deployment ID | `d757213a-5cce-4792-8b68-d6ffe01f7843` |
+| Version ID | `e34ad09f-c406-4da2-b761-2fd6b5c28c4b` |
+| Created | `2026-11-29T12:32:50.536932Z` |
 | Author | `ranjitacharya13@gmail.com` |
-| Rollback deployment ID | `a4d46ead-7bfc-4c58-88ab-23ff94117b9a` |
-| Rollback version ID | `b9288318-7601-468c-a4ac-f3ea4d62fdcd` |
-| Rollback command | `npx wrangler rollback --deployment-id a4d46ead-7bfc-4c58-88ab-23ff94117b9a` (only if rollback is authorized) |
+| Rollback deployment ID | `e02a77a5-5069-4334-b671-2a56e89f093a` |
+| Rollback version ID | `3025d958-5545-4352-9994-d2d6676f6c50` |
+| Rollback command | `npx wrangler rollback --deployment-id e02a77a5-5069-4334-b671-2a56e89f093a` (only if rollback is authorized) |
 
 No DNS, SSL, HTTPS redirect, WWW routing, HSTS, Worker binding or `edunova-x` change was made.
 

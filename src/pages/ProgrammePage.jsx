@@ -106,6 +106,22 @@ export default function ProgrammePage({ programme }) {
             <ListBlock title="Development areas" items={programme.outcomes} />
             <ListBlock title="Example use cases" items={programme.useCases} />
           </div>
+
+          <div className="mt-20 grid gap-12 border-t border-ink/12 pt-14 sm:grid-cols-2 lg:mt-20 lg:gap-20">
+            <ListBlock title="Practical benefits" items={programme.benefits} />
+            <div>
+              <h3 className="font-display text-2xl sm:text-3xl text-ink">Before you enquire</h3>
+              <p className="mt-5 border-t border-ink/12 pt-5 text-base font-light leading-[1.8] text-ink/70">
+                {programme.enquiryPrompt}
+              </p>
+              <a
+                href="/#contact"
+                className="mt-6 inline-block font-mono text-[11px] uppercase tracking-[0.2em] text-champagne-dark transition-colors hover:text-ink sm:text-xs"
+              >
+                Share your context ↗
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -162,6 +178,12 @@ export default function ProgrammePage({ programme }) {
                 <p className="mt-4 text-base font-light leading-[1.85] text-ink/70">{faq.answer}</p>
               </article>
             ))}
+            <article>
+              <h3 className="font-display text-2xl leading-snug text-ink sm:text-[1.7rem]">What should we share when we enquire?</h3>
+              <p className="mt-4 text-base font-light leading-[1.85] text-ink/70">
+                ND—NOBLE will ask about the people involved, their goals and the context before shaping the learning path. Sharing the group, the situations they face and what you want them to do differently helps define appropriate objectives.
+              </p>
+            </article>
           </div>
         </div>
       </section>

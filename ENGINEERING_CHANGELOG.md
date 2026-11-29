@@ -176,6 +176,21 @@ Every change in this session follows: investigate → identify → prioritize �
 | Deployment | None. Current production version `b9288318-7601-468c-a4ac-f3ea4d62fdcd` / deployment `a4d46ead-7bfc-4c58-88ab-23ff94117b9a` verified read-only and unchanged. |
 | Classification | PASSED for site-side technical indexability, sitemap, robots, prerendering and validation; BLOCKED for authenticated GSC findings; NOT TESTED for field CWV; REQUIRES OWNER ACTION for GSC resubmission/URL Inspection and verified profile facts. |
 
+## Change 13 — Add programme benefit and enquiry guidance content
+
+| Field | Detail |
+|---|---|
+| Problem | Programme pages covered focus, audiences, outcomes and FAQs but did not clearly state practical benefit areas or what a prospective customer should share when enquiring. |
+| Root cause | The programme data model had no `benefits` or `enquiryPrompt` fields; the page template had no enquiry-guidance block or shared enquire FAQ. |
+| Files affected | `src/data/content.js`, `src/pages/ProgrammePage.jsx`, `ND_NOBLE_30_DAY_GROWTH_TRACKER.md` |
+| Proposed change | Add verified, non-promissory benefit lists and enquiry prompts to all eight programmes; render them using existing typography and section styles; add one shared FAQ and an in-section contact link. |
+| Expected improvement | Better commercial clarity and more useful enquiries without changing design, branding, images, animations or navigation. |
+| Visual risk | Low; added content uses existing section styles. Screenshots captured at desktop and mobile. |
+| Functional risk | None; links point to the existing contact anchor and no business logic changed. |
+| Rollback | Restore the previous `src/data/content.js` and `src/pages/ProgrammePage.jsx` from the prior commit and redeploy the previous Worker version. |
+| Test status | `npm run build`, `npm run lint`, all six validators, indexability audit, production remote check, browser interaction check and post-deploy Lighthouse passed. Deployment `d757213a-5cce-4792-8b68-d6ffe01f7843` / version `e34ad09f-c406-4da2-b761-2fd6b5c28c4b`. |
+| Classification | PASSED |
+
 ## Explicitly rejected / deferred changes
 
 | Item | Decision | Reason |

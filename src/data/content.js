@@ -115,6 +115,14 @@ export const programmes = [
           'ND—NOBLE follows its published approach of understanding people, goals and context, defining objectives, developing practical learning experiences, supporting application and reinforcing progress.',
       },
     ],
+    benefits: [
+      'Clearer everyday expression and listening',
+      'Greater awareness of personal strengths and habits',
+      'More considered responses in relationships and group settings',
+      'Practical reflection that can be applied in academic, family and work contexts',
+    ],
+    enquiryPrompt:
+      'Share the age group or role, the situations participants find challenging, and what you would like them to handle differently.',
     image: programmeImage['life-skill-training'],
     related: ['english-communication-training', 'career-counselling', 'outbound-and-adventure-training'],
   },
@@ -178,6 +186,14 @@ export const programmes = [
           'The team begins by understanding participants and context, then defines objectives and develops practical learning experiences before supporting application and reflection.',
       },
     ],
+    benefits: [
+      'More confident participation in conversations and presentations',
+      'Vocabulary connected to familiar academic or workplace situations',
+      'Clearer structure when explaining ideas',
+      'More deliberate listening and response in discussions',
+    ],
+    enquiryPrompt:
+      'Share who will attend, where English is used, and the speaking situations they need to prepare for.',
     image: programmeImage['english-communication-training'],
     related: ['employability-and-placement-training', 'corporate-life-skills', 'life-skill-training'],
   },
@@ -241,6 +257,14 @@ export const programmes = [
           'Yes. Outbound and adventure training addresses teamwork, collaboration and leadership through experiential activities, so the two programmes can be connected where relevant.',
       },
     ],
+    benefits: [
+      'A shared language for workplace communication and collaboration',
+      'Clearer expectations around roles, ownership and follow-through',
+      'More intentional approaches to time and priorities',
+      'Practical reflection on how behaviour affects team effectiveness',
+    ],
+    enquiryPrompt:
+      'Share the team context, the behaviours you want to reinforce, and how success will be observed at work.',
     image: programmeImage['corporate-life-skills'],
     related: ['outbound-and-adventure-training', 'hr-and-recruitment-assignment', 'english-communication-training'],
   },
@@ -304,6 +328,14 @@ export const programmes = [
           'Yes. Corporate life skills covers related workplace behaviours, while outbound training provides an experiential setting to practise and reflect on them.',
       },
     ],
+    benefits: [
+      'Practice collaboration in situations outside routine work',
+      'Observed examples of leadership, trust and shared problem-solving',
+      'Structured reflection that connects activities back to work or study',
+      'A common experience teams can refer to after the programme',
+    ],
+    enquiryPrompt:
+      'Share the group size, the teamwork theme you want to develop, and any access or safety requirements.',
     image: programmeImage['outbound-and-adventure-training'],
     related: ['corporate-life-skills', 'life-skill-training', 'faculty-development-training'],
   },
@@ -367,6 +399,14 @@ export const programmes = [
           'Career counselling clarifies direction, while employability and placement training develops practical readiness such as resumes, interviews and workplace communication.',
       },
     ],
+    benefits: [
+      'A clearer view of strengths, interests and possible pathways',
+      'More deliberate goal setting',
+      'A rationale for comparing options',
+      'Better prepared conversations about next steps',
+    ],
+    enquiryPrompt:
+      'Share the participants’ stage, the decisions they face, and the support already available to them.',
     image: programmeImage['career-counselling'],
     related: ['employability-and-placement-training', 'life-skill-training', 'english-communication-training'],
   },
@@ -430,6 +470,14 @@ export const programmes = [
           'Career counselling helps clarify direction. Employability and placement training then supports the practical presentation and readiness needed to pursue a chosen direction.',
       },
     ],
+    benefits: [
+      'A resume that presents relevant strengths clearly',
+      'More prepared responses to common interview questions',
+      'A clearer understanding of workplace expectations',
+      'Practice in communication used during hiring conversations',
+    ],
+    enquiryPrompt:
+      'Share the course or hiring context, the roles participants are targeting, and the interview format they expect.',
     image: programmeImage['employability-and-placement-training'],
     related: ['career-counselling', 'english-communication-training', 'life-skill-training'],
   },
@@ -494,6 +542,14 @@ export const programmes = [
           'Both involve people and organizational effectiveness. Corporate life skills develops broader workplace capability; this programme focuses on recruitment and HR coordination.',
       },
     ],
+    benefits: [
+      'Clearer stages in the recruitment process',
+      'More consistent criteria for candidate evaluation',
+      'More structured interview conversations',
+      'Better follow-through on HR coordination tasks',
+    ],
+    enquiryPrompt:
+      'Share the recruitment tasks involved, who will participate, and the process you want to strengthen.',
     image: programmeImage['hr-and-recruitment-assignment'],
     related: ['corporate-life-skills', 'faculty-development-training', 'employability-and-placement-training'],
   },
@@ -557,6 +613,14 @@ export const programmes = [
           'ND—NOBLE first understands the educators, goals and context, then defines objectives and develops practical learning experiences before supporting application and reflection.',
       },
     ],
+    benefits: [
+      'Reflection on current teaching practice',
+      'Clearer communication with learners and colleagues',
+      'Practical instructional approaches to try in context',
+      'Habits of continuous professional development',
+    ],
+    enquiryPrompt:
+      'Share the educators’ roles, the learner group, and the teaching practice you want to develop.',
     image: programmeImage['faculty-development-training'],
     related: ['corporate-life-skills', 'hr-and-recruitment-assignment', 'life-skill-training'],
   },
