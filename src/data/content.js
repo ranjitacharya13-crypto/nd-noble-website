@@ -62,9 +62,9 @@ export const programmes = [
     eyebrow: 'Personal capability',
     short:
       'ND—NOBLE’s life skill training in Coimbatore focuses on personal development, confidence, communication, interpersonal relationships and everyday capabilities.',
-    metaTitle: 'Life Skill Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'Life Skill Training in Coimbatore | ND Noble',
     metaDescription:
-      'Life skill training in Coimbatore from ND-NOBLE, focusing on confidence, communication, interpersonal relationships and practical everyday capabilities.',
+      'Life skill training in Coimbatore from ND Noble, focusing on confidence, communication, interpersonal relationships and practical everyday capabilities.',
     intro: [
       'Life skills are the practical capabilities that help a person handle everyday situations with clarity, confidence and consideration for others. ND—NOBLE approaches life skill training as personal development that is useful beyond a single classroom or training room.',
       'This programme focuses on communication, confidence, interpersonal relationships and the everyday capabilities that support thoughtful decisions and responsible participation in family, academic and work settings.',
@@ -142,9 +142,9 @@ export const programmes = [
     eyebrow: 'Professional expression',
     short:
       'ND—NOBLE’s English communication training in Coimbatore focuses on spoken English, professional communication, vocabulary, fluency, presentation and confidence.',
-    metaTitle: 'English Communication Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'English Communication Training in Coimbatore | ND Noble',
     metaDescription:
-      'English communication training in Coimbatore from ND-NOBLE, covering spoken English, vocabulary, fluency, presentations and professional expression.',
+      'English communication training in Coimbatore from ND Noble, covering spoken English, vocabulary, fluency, presentations and professional expression.',
     intro: [
       'English communication is often less about knowing isolated words and more about being able to express ideas clearly in real situations. ND—NOBLE frames this programme around spoken English, professional communication and the confidence to participate.',
       'The focus includes vocabulary, fluency, presentation and everyday professional expression. Learning is connected to the contexts participants actually face, whether in study, interviews, meetings or group discussions.',
@@ -222,9 +222,9 @@ export const programmes = [
     eyebrow: 'People and performance',
     short:
       'ND—NOBLE’s corporate life skills training in Coimbatore focuses on workplace behaviour, professional communication, teamwork, leadership, time management and organizational effectiveness.',
-    metaTitle: 'Corporate Life Skills Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'Corporate Life Skills Training in Coimbatore | ND Noble',
     metaDescription:
-      'Corporate life skills training in Coimbatore from ND-NOBLE for workplace communication, teamwork, leadership, time management and organizational effectiveness.',
+      'Corporate life skills training in Coimbatore from ND Noble for workplace communication, teamwork, leadership, time management and organizational effectiveness.',
     intro: [
       'Technical capability alone does not determine how well people work together. Corporate life skills address the behaviours and habits that shape professional relationships, team performance and everyday organizational effectiveness.',
       'ND—NOBLE’s programme focuses on workplace behaviour, professional communication, teamwork, leadership, time management and organizational effectiveness, with practical learning connected to the reality of the participants’ roles.',
@@ -302,9 +302,9 @@ export const programmes = [
     eyebrow: 'Experiential learning',
     short:
       'ND—NOBLE’s outbound and adventure training in Coimbatore focuses on experiential learning, teamwork, collaboration, leadership, trust and practical problem-solving.',
-    metaTitle: 'Outbound and Adventure Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'Outbound and Adventure Training in Coimbatore | ND Noble',
     metaDescription:
-      'Outbound and adventure training in Coimbatore from ND-NOBLE, using experiential activities to develop teamwork, leadership, trust and problem-solving.',
+      'Outbound and adventure training in Coimbatore from ND Noble, using experiential activities to develop teamwork, leadership, trust and problem-solving.',
     intro: [
       'Some learning becomes clearer when participants step outside familiar routines. Outbound and adventure training uses experiential activities as a setting for observing behaviour, practising collaboration and reflecting on how people work together.',
       'The programme focuses on teamwork, collaboration, leadership, trust and practical problem-solving. Activities are meaningful because they are connected back to everyday work and relationships through reflection.',
@@ -382,9 +382,9 @@ export const programmes = [
     eyebrow: 'Direction and clarity',
     short:
       'ND—NOBLE’s career counselling in Coimbatore focuses on career awareness, individual strengths, career pathways, professional goals and informed decisions.',
-    metaTitle: 'Career Counselling in Coimbatore | ND-NOBLE',
+    metaTitle: 'Career Counselling in Coimbatore | ND Noble',
     metaDescription:
-      'Career counselling in Coimbatore from ND-NOBLE, focusing on strengths, career pathways, professional goals and informed decisions.',
+      'Career counselling in Coimbatore from ND Noble, focusing on strengths, career pathways, professional goals and informed decisions.',
     intro: [
       'Career decisions are easier when people understand their strengths, interests and the paths available to them. ND—NOBLE approaches career counselling as a structured conversation that supports awareness and informed choice.',
       'The programme focuses on career awareness, individual strengths, possible pathways, professional goals and the decisions that follow. It is intended to help participants move from vague ambition to a clearer sense of direction.',
@@ -462,9 +462,9 @@ export const programmes = [
     eyebrow: 'Workplace readiness',
     short:
       'ND—NOBLE’s employability skills training in Coimbatore focuses on interview preparation, resume development, workplace readiness, communication and employment skills.',
-    metaTitle: 'Employability Skills Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'Employability Skills Training in Coimbatore | ND Noble',
     metaDescription:
-      'Employability skills training in Coimbatore from ND-NOBLE, covering resumes, interviews, workplace readiness and communication for job seekers.',
+      'Employability skills training in Coimbatore from ND Noble, covering resumes, interviews, workplace readiness and communication for job seekers.',
     intro: [
       'Employability is the bridge between learning and meaningful participation in work. ND—NOBLE’s programme focuses on the practical capabilities students and early-career candidates need as they approach employment.',
       'The emphasis includes interview preparation, resume development, workplace readiness, communication and employment skills. These areas are approached together, so a candidate learns not only how to present experience but also how to understand the workplace they are entering.',
@@ -542,9 +542,9 @@ export const programmes = [
     eyebrow: 'People operations',
     short:
       'ND—NOBLE’s HR and recruitment assignment support in Coimbatore focuses on recruitment processes, candidate evaluation, interviewing and HR coordination.',
-    metaTitle: 'HR and Recruitment Assignment Support in Coimbatore | ND-NOBLE',
+    metaTitle: 'HR and Recruitment Assignment Support in Coimbatore | ND Noble',
     metaDescription:
-      'HR and recruitment assignment support in Coimbatore from ND-NOBLE, covering recruitment processes, candidate evaluation, interviewing and HR coordination.',
+      'HR and recruitment assignment support in Coimbatore from ND Noble, covering recruitment processes, candidate evaluation, interviewing and HR coordination.',
     intro: [
       'Recruitment and HR coordination involve more than filling a role. They require clear process, thoughtful evaluation and communication that respects both organizational needs and candidate experience.',
       'This programme focuses on recruitment processes, candidate evaluation, interviewing, HR coordination and related professional assignments. It is designed around practical people-operations capability rather than abstract theory.',
@@ -623,9 +623,9 @@ export const programmes = [
     eyebrow: 'Educator growth',
     short:
       'ND—NOBLE’s faculty development training in Coimbatore focuses on teaching effectiveness, professional development, communication, instructional practices and continuous learning.',
-    metaTitle: 'Faculty Development Training in Coimbatore | ND-NOBLE',
+    metaTitle: 'Faculty Development Training in Coimbatore | ND Noble',
     metaDescription:
-      'Faculty development training in Coimbatore from ND-NOBLE, focused on teaching effectiveness, communication, instructional practices and continuous learning.',
+      'Faculty development training in Coimbatore from ND Noble, focused on teaching effectiveness, communication, instructional practices and continuous learning.',
     intro: [
       'Faculty development is about strengthening the practice of teaching and the conditions in which learning happens. ND—NOBLE approaches it as professional growth for educators, centred on teaching effectiveness and continuous improvement.',
       'The programme focuses on teaching effectiveness, professional development, communication, instructional practices and continuous learning. It recognises educators as learners whose reflection and development directly shape the experience of students.',
